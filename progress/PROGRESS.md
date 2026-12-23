@@ -117,7 +117,7 @@ Cập nhật bổ sung ngày 23/12/2026. Các bảng PC-1 và PC-2 phía trên g
 | A-01–A-03 | Có mã và test | [Classifier](../rule_engine/classifier.py), [test quy tắc](../tests/test_classifier.py) |
 | A-04–A-07 | Đã mở rộng test | [Ca biên, dữ liệu thiếu, lý do và audit](../tests/test_classifier.py) |
 | A-08 | Xong | [CI checkout mới và pytest][ci23] |
-| A-09 | Đang | [Workflow](../.github/workflows/test.yml) có pull_request. Cần kiểm tra lượt chạy trên PR nội bộ. |
+| A-09 | Xong | [Workflow](../.github/workflows/test.yml) có pull_request. Lần chạy trên [PR nội bộ #1](https://github.com/nhom-37/ktpmud-bkt-ruleengine-starter/pull/1) đạt 6 test và 26 subtest: [CI](https://github.com/nhom-37/ktpmud-bkt-ruleengine-starter/actions/runs/51238327802). |
 | A-10 | Xong | [Báo cáo](../TEST_REPORT.md), 3.000 lượt, p95 0,0255 ms |
 | A-11 | Xong | [README](../README.md) |
 
