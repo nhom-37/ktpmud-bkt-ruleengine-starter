@@ -108,11 +108,32 @@ Nhóm đã chuẩn bị yêu cầu, kế hoạch kiểm thử và ADR cho Checkp
 
 - Cần xác nhận CI và `validate` trên GitHub. Báo cáo test hiện ghi kết quả cục bộ.
 
-## Kết quả cuối — Freeze 19/11/2026
+## Kết quả cuối — đối chiếu mốc Freeze 19/11/2026
 
-- Tag dự kiến: `bkt-2026-N37-rc1`. Ghi SHA tại Freeze.
-- Trạng thái cuối từng mã AC: cập nhật bảng 2.2 tại Freeze.
-- Những việc trong timeline chưa hoàn thành và lý do: cập nhật tại Freeze.
+Cập nhật bổ sung ngày 23/12/2026. Các bảng PC-1 và PC-2 phía trên giữ nguyên nội dung ở thời điểm lập. [Bản PC-2][pc2] vẫn ở nhánh pc-2. Chưa có bằng chứng gắn tag `bkt-2026-N37-rc1` trước hạn. Bản bổ sung ở nhánh n37-review.
+
+| Mã | Trạng thái bổ sung | Bằng chứng |
+|---|---|---|
+| A-01–A-03 | Có mã và test | [Classifier](../rule_engine/classifier.py), [test quy tắc](../tests/test_classifier.py) |
+| A-04–A-07 | Đã mở rộng test | [Ca biên, dữ liệu thiếu, lý do và audit](../tests/test_classifier.py) |
+| A-08 | Xong | [CI checkout mới và pytest][ci23] |
+| A-09 | Đang | [Workflow](../.github/workflows/test.yml) có pull_request. Cần kiểm tra lượt chạy trên PR nội bộ. |
+| A-10 | Xong | [Báo cáo](../TEST_REPORT.md), 3.000 lượt, p95 0,0255 ms |
+| A-11 | Xong | [README](../README.md) |
+
+### Đối chiếu thời hạn và công việc còn lại
+
+- [PC-1][confirm] đã xác nhận ngày 11/11. Không tìm thấy xác nhận của N37 trong [PC-2](https://github.com/fossbk-spec/ktpmud-project/issues/18). [PR #48][submission] mở lúc 17:45 giờ Việt Nam ngày 18/11, sau khung PC-2. Bản ban đầu đã qua [validate][validate].
+- Tại thời điểm lập PC-2, nhóm còn chờ CI. [Lượt chạy PC-2][ci18] sau đó đã thành công. Ngày 23/12 bổ sung [bộ test][extra], kết quả đo và hồ sơ phân công. Chưa xác minh được lý do trễ Freeze.
+- TV1 phụ trách phân tích, TV2 báo cáo, TV3 thiết kế, lập trình và GitHub. [Nhật ký AI](../AI_USE.md) ghi nhận nhóm chưa review. Nhóm cần duyệt bản bổ sung, quyết định phát hành và xác nhận trạng thái nộp với giảng viên.
+
+[pc2]: https://github.com/nhom-37/ktpmud-bkt-ruleengine-starter/tree/1d9f6ff2d801467c2a3696466ac83e46e55db9bd
+[ci23]: https://github.com/nhom-37/ktpmud-bkt-ruleengine-starter/actions/runs/51237193516
+[ci18]: https://github.com/nhom-37/ktpmud-bkt-ruleengine-starter/actions/runs/44288161796
+[confirm]: https://github.com/fossbk-spec/ktpmud-project/issues/17#issuecomment-6786220411
+[submission]: https://github.com/fossbk-spec/ktpmud-project/pull/48
+[validate]: https://github.com/fossbk-spec/ktpmud-project/pull/48#issuecomment-6976244864
+[extra]: https://github.com/nhom-37/ktpmud-bkt-ruleengine-starter/commit/fc11102
 
 [cp1]: https://github.com/nhom-37/ktpmud-bkt-ruleengine-starter/tree/7b647ce4a8986d6e4f2f090a23f379cf4f517803
 [ci-erratum]: https://github.com/fossbk-spec/ktpmud-project/issues/16
